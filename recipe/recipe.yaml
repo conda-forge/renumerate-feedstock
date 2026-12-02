@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: renumerate
-  version: "2.5.1"
+  version: "2.5.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name }}-${{ version }}.tar.gz
-  sha256: a82aaa9cddb090254fe32325d06ed97b790546b0f53257a32542487580ddb14c
+  sha256: 44ded80cad80b62d0373dd56a54408a7542e56070af5423329fe7eb3580c73b0
 
 build:
   number: 0
